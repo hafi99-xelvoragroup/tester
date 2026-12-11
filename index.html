@@ -888,8 +888,254 @@
         }
 
         /* ==========================================================================
-           10. RESPONSIVE BREAKPOINTS (MOBILE & TABLET)
+           10. GERBANG PILIHAN PORTAL KLASIFIKASI (LANDING LOBBY)
            ========================================================================== */
+        .portal-hero {
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+            padding: 28px 32px;
+            margin-bottom: 26px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .portal-hero-title {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            letter-spacing: -0.015em;
+            margin-bottom: 6px;
+        }
+
+        .portal-hero-desc {
+            font-size: 0.92rem;
+            color: var(--text-secondary);
+            max-width: 640px;
+        }
+
+        .portal-global-stats {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            background-color: var(--bg-subtle);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 12px 18px;
+            flex-wrap: wrap;
+        }
+
+        .portal-global-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .portal-global-label {
+            font-size: 0.74rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: var(--text-muted);
+        }
+
+        .portal-global-val {
+            font-size: 1.05rem;
+            font-weight: 800;
+            color: var(--brand-primary);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .portal-global-divider {
+            width: 1px;
+            height: 32px;
+            background-color: var(--border-color);
+        }
+
+        .portal-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .portal-card {
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+            padding: 26px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 20px;
+            text-decoration: none;
+            color: inherit;
+            transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .portal-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--brand-accent);
+        }
+
+        .portal-card-top {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+        }
+
+        .portal-card-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .portal-card-icon.unit {
+            background-color: #e0e7ff;
+            color: #3730a3;
+        }
+
+        .portal-card-icon.sparepart {
+            background-color: #fef3c7;
+            color: #92400e;
+        }
+
+        .portal-card-icon.service {
+            background-color: #f3e8ff;
+            color: #6b21a8;
+        }
+
+        .portal-card-icon.book {
+            background-color: #cffafe;
+            color: #155e75;
+        }
+
+        .portal-card-tag {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-muted);
+            margin-bottom: 4px;
+        }
+
+        .portal-card-title {
+            font-size: 1.12rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            margin-bottom: 6px;
+            line-height: 1.3;
+        }
+
+        .portal-card-desc {
+            font-size: 0.86rem;
+            color: var(--text-secondary);
+            line-height: 1.45;
+        }
+
+        .portal-card-bottom {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border-color);
+            flex-wrap: wrap;
+        }
+
+        .portal-card-metrics {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .portal-card-count {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--text-muted);
+        }
+
+        .portal-card-budget {
+            font-size: 0.96rem;
+            font-weight: 800;
+            color: var(--text-primary);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .portal-enter-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 14px;
+            border-radius: var(--radius-sm);
+            background-color: var(--brand-accent-light);
+            color: var(--brand-primary);
+            font-size: 0.84rem;
+            font-weight: 700;
+            transition: background-color 0.15s ease, color 0.15s ease;
+        }
+
+        .portal-card:hover .portal-enter-pill {
+            background-color: var(--brand-primary);
+            color: #ffffff;
+        }
+
+        /* Banner Identitas Portal Aktif di Dashboard Khusus */
+        .active-portal-bar {
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-left: 4px solid var(--brand-primary);
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+            padding: 16px 22px;
+            margin-bottom: 22px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .active-portal-info {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .active-portal-eyebrow {
+            font-size: 0.74rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--brand-accent);
+        }
+
+        .active-portal-name {
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: var(--text-primary);
+        }
+
+        /* ==========================================================================
+           11. RESPONSIVE BREAKPOINTS (MOBILE & TABLET)
+           ========================================================================== */
+        @media (max-width: 768px) {
+            .portal-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
         @media (max-width: 640px) {
             .header-container {
                 padding: 14px 16px;
@@ -957,7 +1203,7 @@
             </div>
 
             <!-- Tombol Merah Hapus Semua Data (Hanya tampil di Dashboard Utama) -->
-            <div id="header-actions-dashboard">
+            <div id="header-actions-dashboard" class="hidden">
                 <button type="button" id="btn-hapus-semua" class="btn btn-danger">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                         <polyline points="3 6 5 6 21 6"></polyline>
@@ -978,13 +1224,177 @@
     <main class="main-container">
 
         <!-- ====================================================================
-             VIEW 1: HALAMAN UTAMA (DASHBOARD DAFTAR ITEM)
+             VIEW 0: GERBANG PILIHAN PORTAL KLASIFIKASI KOMPONEN
              ==================================================================== -->
-        <section id="view-dashboard">
+        <section id="view-portal">
+            <div class="portal-hero">
+                <div>
+                    <h2 class="portal-hero-title">Pilih Portal Klasifikasi Komponen</h2>
+                    <p class="portal-hero-desc">
+                        Setiap klasifikasi komponen memiliki dashboard penginputan, rekapitulasi anggaran, dan daftar rincian khusus. Silakan pilih portal klasifikasi yang ingin Anda kelola.
+                    </p>
+                </div>
+                <div class="portal-global-stats">
+                    <div class="portal-global-item">
+                        <span class="portal-global-label">Total Seluruh Portal</span>
+                        <span class="portal-global-val" id="global-total-paket">0 Paket</span>
+                    </div>
+                    <div class="portal-global-divider" aria-hidden="true"></div>
+                    <div class="portal-global-item">
+                        <span class="portal-global-label">Akumulasi Anggaran</span>
+                        <span class="portal-global-val" id="global-total-anggaran">Rp 0</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portal-grid">
+                <!-- Portal 1: Unit Utama / Perangkat -->
+                <a href="?cat=unit" class="portal-card" data-portal-slug="unit">
+                    <div class="portal-card-top">
+                        <div class="portal-card-icon unit" aria-hidden="true">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                <line x1="8" y1="21" x2="16" y2="21"></line>
+                                <line x1="12" y1="17" x2="12" y2="21"></line>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="portal-card-tag">Portal Klasifikasi 01</span>
+                            <h3 class="portal-card-title">Unit Utama / Perangkat</h3>
+                            <p class="portal-card-desc">Dashboard khusus penginputan dan anggaran perangkat keras inti, mesin utama, server, serta infrastruktur sistem.</p>
+                        </div>
+                    </div>
+                    <div class="portal-card-bottom">
+                        <div class="portal-card-metrics">
+                            <span class="portal-card-count" id="portal-count-unit">0 Paket Tercatat</span>
+                            <span class="portal-card-budget" id="portal-budget-unit">Rp 0</span>
+                        </div>
+                        <span class="portal-enter-pill">
+                            Masuk Dashboard
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Portal 2: Suku Cadang & Aksesoris -->
+                <a href="?cat=sparepart" class="portal-card" data-portal-slug="sparepart">
+                    <div class="portal-card-top">
+                        <div class="portal-card-icon sparepart" aria-hidden="true">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="portal-card-tag">Portal Klasifikasi 02</span>
+                            <h3 class="portal-card-title">Suku Cadang &amp; Aksesoris</h3>
+                            <p class="portal-card-desc">Dashboard khusus penginputan dan anggaran komponen pengganti, modul tambahan, kabel, serta perlengkapan pendukung.</p>
+                        </div>
+                    </div>
+                    <div class="portal-card-bottom">
+                        <div class="portal-card-metrics">
+                            <span class="portal-card-count" id="portal-count-sparepart">0 Paket Tercatat</span>
+                            <span class="portal-card-budget" id="portal-budget-sparepart">Rp 0</span>
+                        </div>
+                        <span class="portal-enter-pill">
+                            Masuk Dashboard
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Portal 3: Jasa Instalasi & Pemeliharaan -->
+                <a href="?cat=service" class="portal-card" data-portal-slug="service">
+                    <div class="portal-card-top">
+                        <div class="portal-card-icon service" aria-hidden="true">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="3"></circle>
+                                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="portal-card-tag">Portal Klasifikasi 03</span>
+                            <h3 class="portal-card-title">Jasa Instalasi &amp; Pemeliharaan</h3>
+                            <p class="portal-card-desc">Dashboard khusus penginputan dan anggaran layanan implementasi, konfigurasi teknis, serta pemeliharaan berkala.</p>
+                        </div>
+                    </div>
+                    <div class="portal-card-bottom">
+                        <div class="portal-card-metrics">
+                            <span class="portal-card-count" id="portal-count-service">0 Paket Tercatat</span>
+                            <span class="portal-card-budget" id="portal-budget-service">Rp 0</span>
+                        </div>
+                        <span class="portal-enter-pill">
+                            Masuk Dashboard
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Portal 4: Buku & Materi Cetak -->
+                <a href="?cat=book" class="portal-card" data-portal-slug="book">
+                    <div class="portal-card-top">
+                        <div class="portal-card-icon book" aria-hidden="true">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="portal-card-tag">Portal Klasifikasi 04</span>
+                            <h3 class="portal-card-title">Buku &amp; Materi Cetak</h3>
+                            <p class="portal-card-desc">Dashboard khusus penginputan dan anggaran panduan operasional, dokumentasi cetak, serta modul referensi teknis.</p>
+                        </div>
+                    </div>
+                    <div class="portal-card-bottom">
+                        <div class="portal-card-metrics">
+                            <span class="portal-card-count" id="portal-count-book">0 Paket Tercatat</span>
+                            <span class="portal-card-budget" id="portal-budget-book">Rp 0</span>
+                        </div>
+                        <span class="portal-enter-pill">
+                            Masuk Dashboard
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- ====================================================================
+             VIEW 1: HALAMAN UTAMA (DASHBOARD DAFTAR ITEM KHUSUS KLASIFIKASI)
+             ==================================================================== -->
+        <section id="view-dashboard" class="hidden">
+            <!-- Bar Identitas Portal Klasifikasi Aktif & Tombol Ganti Portal -->
+            <div class="active-portal-bar">
+                <div class="active-portal-info">
+                    <div>
+                        <div class="active-portal-eyebrow">Portal Klasifikasi Komponen Aktif</div>
+                        <div class="active-portal-name" id="active-portal-title">Unit Utama / Perangkat</div>
+                    </div>
+                </div>
+                <a href="portal_katalog_anggaran.html" id="link-ganti-portal" class="btn btn-secondary">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="19" y1="12" x2="5" y2="12"></line>
+                        <polyline points="12 19 5 12 12 5"></polyline>
+                    </svg>
+                    Ganti Portal Klasifikasi
+                </a>
+            </div>
+
             <!-- Kartu Ringkasan & Tombol Aksi di Pojok Kanan Bawah -->
             <div class="summary-card">
                 <div class="summary-card-header">
-                    <span class="summary-card-title">Ringkasan Katalog &amp; Alokasi Anggaran</span>
+                    <span class="summary-card-title" id="summary-card-heading">Ringkasan Katalog &amp; Alokasi Anggaran</span>
                     <span class="sync-badge" id="sync-status-badge" title="Data tersinkronisasi otomatis antar-tab browser">
                         <span class="sync-dot"></span>
                         Sinkronisasi Real-Time Aktif
@@ -1004,7 +1414,7 @@
                         <div>
                             <div class="metric-label">Total Paket / Item Tercatat</div>
                             <div class="metric-value" id="summary-total-paket">0 Paket</div>
-                            <div class="metric-sub">Seluruh rincian komponen dalam katalog lokal</div>
+                            <div class="metric-sub" id="summary-paket-sub">Rincian komponen pada portal klasifikasi ini</div>
                         </div>
                     </div>
 
@@ -1019,14 +1429,14 @@
                         <div>
                             <div class="metric-label">Total Anggaran Tercatat</div>
                             <div class="metric-value" id="summary-total-anggaran">Rp 0</div>
-                            <div class="metric-sub">Akumulasi nilai pengadaan seluruh item</div>
+                            <div class="metric-sub" id="summary-anggaran-sub">Akumulasi nilai pengadaan pada klasifikasi ini</div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Pojok Kanan Bawah Kartu Utama: Tautan Standar <a> ke ?view=form -->
+                <!-- Pojok Kanan Bawah Kartu Utama: Tautan Standar <a> ke ?cat=...&view=form -->
                 <div class="summary-card-footer">
-                    <a href="?view=form" id="btn-tambah-item" class="btn btn-primary">+ Input Rincian Item Baru</a>
+                    <a href="?cat=unit&view=form" id="btn-tambah-item" class="btn btn-primary">+ Input Rincian Item Baru</a>
                 </div>
             </div>
 
@@ -1034,7 +1444,7 @@
             <div class="table-card">
                 <div class="table-header-bar">
                     <div>
-                        <h2 class="table-title">Daftar Rincian Katalog &amp; Anggaran Tersimpan</h2>
+                        <h2 class="table-title" id="table-portal-title">Daftar Rincian Katalog &amp; Anggaran Tersimpan</h2>
                         <p class="table-caption">Otomatis diperbarui apabila terdapat penambahan data dari tab browser lain.</p>
                     </div>
                 </div>
@@ -1075,7 +1485,8 @@
 
                 <div class="form-card">
                     <div class="form-card-header">
-                        <h2 class="form-card-title">Input Rincian Item &amp; Anggaran Baru</h2>
+                        <div id="form-portal-badge" class="cat-badge cat-unit" style="margin-bottom: 10px;">Unit Utama / Perangkat</div>
+                        <h2 class="form-card-title" id="form-portal-title">Input Rincian Item &amp; Anggaran Baru</h2>
                         <p class="form-card-desc">Lengkapi seluruh kolom rincian komponen di bawah ini sebelum menyimpan ke katalog.</p>
                     </div>
 
@@ -1091,26 +1502,7 @@
                                 <span id="form-validation-text">Harap lengkapi semua kolom yang wajib diisi.</span>
                             </div>
 
-                            <!-- 1. Klasifikasi Komponen (Input Readonly + Tombol Choose) -->
-                            <div class="form-group">
-                                <label for="input-kategori" class="form-label">
-                                    Klasifikasi Komponen <span class="required-star">*</span>
-                                </label>
-                                <div class="input-group-row">
-                                    <input
-                                        type="text"
-                                        id="input-kategori"
-                                        class="form-control"
-                                        readonly
-                                        required
-                                        placeholder="Klik tombol Choose untuk memilih klasifikasi..."
-                                    >
-                                    <button type="button" id="btn-choose" class="btn btn-secondary">Choose</button>
-                                </div>
-                                <span class="helper-text">Pilih salah satu dari 4 kategori komponen pengadaan standar.</span>
-                            </div>
-
-                            <!-- 2. ID Barang / SKU -->
+                            <!-- 1. ID Barang / SKU -->
                             <div class="form-group">
                                 <label for="input-id" class="form-label">
                                     ID Barang / SKU <span class="required-star">*</span>
@@ -1120,12 +1512,11 @@
                                     id="input-id"
                                     class="form-control"
                                     required
-                                    placeholder="Contoh: SKU-2026-001"
                                     autocomplete="off"
                                 >
                             </div>
 
-                            <!-- 3. Nama Barang / Uraian -->
+                            <!-- 2. Nama Barang / Uraian -->
                             <div class="form-group">
                                 <label for="input-nama" class="form-label">
                                     Nama Barang / Uraian <span class="required-star">*</span>
@@ -1140,7 +1531,7 @@
                                 >
                             </div>
 
-                            <!-- 4. Jumlah Anggaran (Rp) -->
+                            <!-- 3. Jumlah Anggaran (Rp) -->
                             <div class="form-group">
                                 <label for="input-anggaran" class="form-label">
                                     Jumlah Anggaran (Rp) <span class="required-star">*</span>
@@ -1157,7 +1548,7 @@
                                 <span id="anggaran-preview" class="currency-preview">Terbilang Format: Rp 0</span>
                             </div>
 
-                            <!-- 5. Tanggal Pengadaan -->
+                            <!-- 4. Tanggal Pengadaan -->
                             <div class="form-group">
                                 <label for="input-tanggal" class="form-label">
                                     Tanggal Pengadaan <span class="required-star">*</span>
@@ -1171,7 +1562,7 @@
                             </div>
                         </div>
 
-                        <!-- 6. Tombol Save Hijau -->
+                        <!-- 5. Tombol Save Hijau -->
                         <div class="form-footer">
                             <button type="submit" id="btn-save" class="btn btn-success">
                                 <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
@@ -1190,69 +1581,6 @@
     </main>
 
     <!-- ========================================================================
-         MODAL POP-UP: PILIH KLASIFIKASI KOMPONEN
-         ======================================================================== -->
-    <div id="modal-kategori" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-kategori-title">
-        <div class="modal-box">
-            <div class="modal-header">
-                <h3 id="modal-kategori-title" class="modal-title">Pilih Klasifikasi Komponen</h3>
-                <button type="button" id="btn-close-modal-kategori" class="modal-close-btn" aria-label="Tutup modal">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                        <line x1="18" y1="6" x2="6" y2="18"></line>
-                        <line x1="6" y1="6" x2="18" y2="18"></line>
-                    </svg>
-                </button>
-            </div>
-            <div class="modal-body">
-                <div class="category-list">
-                    <button type="button" class="category-option-btn" data-value="Unit Utama / Perangkat">
-                        <div>
-                            <span class="category-option-title">Unit Utama / Perangkat</span>
-                            <span class="category-option-sub">Perangkat keras inti, mesin utama, atau infrastruktur sistem</span>
-                        </div>
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                            <polyline points="9 18 15 12 9 6"></polyline>
-                        </svg>
-                    </button>
-
-                    <button type="button" class="category-option-btn" data-value="Suku Cadang &amp; Aksesoris">
-                        <div>
-                            <span class="category-option-title">Suku Cadang &amp; Aksesoris</span>
-                            <span class="category-option-sub">Komponen pengganti, modul tambahan, kabel, dan perlengkapan</span>
-                        </div>
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                            <polyline points="9 18 15 12 9 6"></polyline>
-                        </svg>
-                    </button>
-
-                    <button type="button" class="category-option-btn" data-value="Jasa Instalasi &amp; Pemeliharaan">
-                        <div>
-                            <span class="category-option-title">Jasa Instalasi &amp; Pemeliharaan</span>
-                            <span class="category-option-sub">Layanan implementasi, konfigurasi teknis, dan pemeliharaan berkala</span>
-                        </div>
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                            <polyline points="9 18 15 12 9 6"></polyline>
-                        </svg>
-                    </button>
-
-                    <button type="button" class="category-option-btn" data-value="Buku &amp; Materi Cetak">
-                        <div>
-                            <span class="category-option-title">Buku &amp; Materi Cetak</span>
-                            <span class="category-option-sub">Panduan operasional, dokumentasi cetak, dan modul referensi</span>
-                        </div>
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                            <polyline points="9 18 15 12 9 6"></polyline>
-                        </svg>
-                    </button>
-                </div>
-            </div>
-            <div class="modal-footer">
-                <button type="button" id="btn-cancel-modal-kategori" class="btn btn-secondary">Batal</button>
-            </div>
-        </div>
-    </div>
-
-    <!-- ========================================================================
          MODAL KONFIRMASI: HAPUS SEMUA DATA (TANPA WINDOW.CONFIRM)
          ======================================================================== -->
     <div id="modal-konfirmasi-hapus" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-hapus-title">
@@ -1267,8 +1595,8 @@
                 </button>
             </div>
             <div class="modal-body">
-                <p style="color: var(--text-secondary); font-size: 0.94rem;">
-                    Apakah Anda yakin ingin menghapus <strong>seluruh rincian katalog dan anggaran</strong> yang tersimpan di penyimpanan lokal browser ini? Tindakan ini tidak dapat dibatalkan.
+                <p id="modal-hapus-desc" style="color: var(--text-secondary); font-size: 0.94rem;">
+                    Apakah Anda yakin ingin menghapus <strong>seluruh rincian katalog dan anggaran</strong> pada portal klasifikasi ini? Tindakan ini tidak dapat dibatalkan.
                 </p>
             </div>
             <div class="modal-footer">
@@ -1306,12 +1634,42 @@
             // Kunci penyimpanan lokal konsisten di seluruh tab
             const STORAGE_KEY = 'nusantara_katalog_anggaran_v1';
 
+            // Definisi 4 Portal Klasifikasi Komponen
+            const PORTAL_CATEGORIES = {
+                unit: {
+                    slug: 'unit',
+                    name: 'Unit Utama / Perangkat'
+                },
+                sparepart: {
+                    slug: 'sparepart',
+                    name: 'Suku Cadang & Aksesoris'
+                },
+                service: {
+                    slug: 'service',
+                    name: 'Jasa Instalasi & Pemeliharaan'
+                },
+                book: {
+                    slug: 'book',
+                    name: 'Buku & Materi Cetak'
+                }
+            };
+
             // Elemen-elemen utama DOM
+            const viewPortal = document.getElementById('view-portal');
             const viewDashboard = document.getElementById('view-dashboard');
             const viewForm = document.getElementById('view-form');
             const headerActionsDashboard = document.getElementById('header-actions-dashboard');
 
-            // Elemen Dashboard
+            // Elemen Gerbang Portal
+            const globalTotalPaket = document.getElementById('global-total-paket');
+            const globalTotalAnggaran = document.getElementById('global-total-anggaran');
+            const portalCards = document.querySelectorAll('.portal-card');
+
+            // Elemen Dashboard Khusus Klasifikasi
+            const activePortalTitle = document.getElementById('active-portal-title');
+            const linkGantiPortal = document.getElementById('link-ganti-portal');
+            const summaryCardHeading = document.getElementById('summary-card-heading');
+            const tablePortalTitle = document.getElementById('table-portal-title');
             const summaryTotalPaket = document.getElementById('summary-total-paket');
             const summaryTotalAnggaran = document.getElementById('summary-total-anggaran');
             const tabelRincianBody = document.getElementById('tabel-rincian-body');
@@ -1320,15 +1678,16 @@
 
             // Elemen Modal Konfirmasi Hapus
             const modalKonfirmasiHapus = document.getElementById('modal-konfirmasi-hapus');
+            const modalHapusDesc = document.getElementById('modal-hapus-desc');
             const btnCloseModalHapus = document.getElementById('btn-close-modal-hapus');
             const btnBatalHapus = document.getElementById('btn-batal-hapus');
             const btnKonfirmasiHapus = document.getElementById('btn-konfirmasi-hapus');
 
-            // Elemen Formulir (?view=form)
+            // Elemen Formulir (?cat=...&view=form)
             const linkKembaliDashboard = document.getElementById('link-kembali-dashboard');
+            const formPortalBadge = document.getElementById('form-portal-badge');
+            const formPortalTitle = document.getElementById('form-portal-title');
             const formInputItem = document.getElementById('form-input-item');
-            const inputKategori = document.getElementById('input-kategori');
-            const btnChoose = document.getElementById('btn-choose');
             const inputId = document.getElementById('input-id');
             const inputNama = document.getElementById('input-nama');
             const inputAnggaran = document.getElementById('input-anggaran');
@@ -1338,103 +1697,82 @@
             const formValidationAlert = document.getElementById('form-validation-alert');
             const formValidationText = document.getElementById('form-validation-text');
 
-            // Elemen Modal Kategori & Notifikasi
-            const modalKategori = document.getElementById('modal-kategori');
-            const btnCloseModalKategori = document.getElementById('btn-close-modal-kategori');
-            const btnCancelModalKategori = document.getElementById('btn-cancel-modal-kategori');
-            const categoryOptionBtns = document.querySelectorAll('.category-option-btn');
+            // Elemen Notifikasi
             const saveNotificationOverlay = document.getElementById('save-notification-overlay');
             const toastNotice = document.getElementById('toast-notice');
 
-            let lastKnownCount = 0;
+            // State aktif di memori agar navigasi selalu berjalan mulus di semua lingkungan browser
+            let currentPortalSlug = null;
+            let currentViewMode = 'portal';
+            let memoryFallbackStorage = [];
             let toastTimer = null;
 
             /* ======================================================================
-               UTILITAS PEMFORMATAN & PENYIMPANAN (LOCALSTORAGE)
+               FUNGSI UTILITAS & PENYIMPANAN LOCALSTORAGE
                ====================================================================== */
 
-            /**
-             * Mendapatkan URL halaman utama tanpa parameter query (?view=form),
-             * bekerja mulus baik dibuka lewat file:// maupun http(s)://
-             */
-            function getMainPageUrl() {
-                return window.location.href.split('?')[0];
+            function getCategoryConfig(slug) {
+                if (!slug || !Object.prototype.hasOwnProperty.call(PORTAL_CATEGORIES, slug)) {
+                    return null;
+                }
+                return PORTAL_CATEGORIES[slug];
             }
 
-            /**
-             * Membaca daftar rincian dari localStorage dengan penanganan error
-             */
             function getStoredItems() {
                 try {
-                    const raw = localStorage.getItem(STORAGE_KEY);
+                    const raw = window.localStorage.getItem(STORAGE_KEY);
                     if (!raw) return [];
                     const parsed = JSON.parse(raw);
                     return Array.isArray(parsed) ? parsed : [];
                 } catch (err) {
-                    console.error('Gagal membaca data dari localStorage:', err);
-                    return [];
+                    return memoryFallbackStorage;
                 }
             }
 
-            /**
-             * Menyimpan daftar rincian ke localStorage
-             */
             function saveStoredItems(items) {
+                memoryFallbackStorage = Array.isArray(items) ? items : [];
                 try {
-                    localStorage.setItem(STORAGE_KEY, JSON.stringify(items));
-                    return true;
+                    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(memoryFallbackStorage));
                 } catch (err) {
-                    console.error('Gagal menyimpan data ke localStorage:', err);
-                    return false;
+                    // Tetap tersimpan di memori sesi jika localStorage dibatasi
                 }
             }
 
-            /**
-             * Format angka ke mata uang Rupiah Indonesia (contoh: Rp 12.500.000)
-             */
-            function formatRupiah(angka) {
-                const num = Number(angka) || 0;
-                return 'Rp ' + num.toLocaleString('id-ID', {
+            function formatRupiah(amount) {
+                const numeric = Number(amount) || 0;
+                return 'Rp ' + new Intl.NumberFormat('id-ID', {
                     minimumFractionDigits: 0,
                     maximumFractionDigits: 0
-                });
+                }).format(numeric);
             }
 
-            /**
-             * Format waktu input saat data disimpan (DD/MM/YYYY HH:mm:ss)
-             */
-            function formatWaktuInput(dateObj) {
-                const pad = (n) => String(n).padStart(2, '0');
-                const tgl = pad(dateObj.getDate());
-                const bln = pad(dateObj.getMonth() + 1);
-                const thn = dateObj.getFullYear();
-                const jam = pad(dateObj.getHours());
-                const mnt = pad(dateObj.getMinutes());
-                const dtk = pad(dateObj.getSeconds());
-                return `${tgl}/${bln}/${thn} ${jam}:${mnt}:${dtk}`;
-            }
-
-            /**
-             * Format tanggal pengadaan YYYY-MM-DD menjadi format Indonesia yang mudah dibaca
-             */
-            function formatTanggalPengadaan(isoDateStr) {
-                if (!isoDateStr) return '-';
-                const parts = isoDateStr.split('-');
-                if (parts.length !== 3) return isoDateStr;
-                const bulanIndo = [
+            function formatTanggalIndonesia(dateStr) {
+                if (!dateStr) return '-';
+                const parts = dateStr.split('-');
+                if (parts.length !== 3) return dateStr;
+                const bulan = [
                     'Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun',
                     'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des'
                 ];
                 const tahun = parts[0];
-                const bulanIdx = parseInt(parts[1], 10) - 1;
+                const idxBulan = parseInt(parts[1], 10) - 1;
                 const hari = parts[2];
-                const namaBulan = bulanIndo[bulanIdx] || parts[1];
-                return `${hari} ${namaBulan} ${tahun}`;
+                return `${hari} ${bulan[idxBulan] || parts[1]} ${tahun}`;
             }
 
-            /**
-             * Menentukan kelas badge CSS berdasarkan klasifikasi komponen
-             */
+            function formatWaktuInput(dateObj) {
+                const pad = (n) => String(n).padStart(2, '0');
+                const tgl = `${pad(dateObj.getDate())}/${pad(dateObj.getMonth() + 1)}/${dateObj.getFullYear()}`;
+                const jam = `${pad(dateObj.getHours())}:${pad(dateObj.getMinutes())}:${pad(dateObj.getSeconds())}`;
+                return `${tgl} ${jam}`;
+            }
+
+            function escapeHtml(text) {
+                const div = document.createElement('div');
+                div.textContent = text == null ? '' : String(text);
+                return div.innerHTML;
+            }
+
             function getCategoryBadgeClass(kategori) {
                 switch (kategori) {
                     case 'Unit Utama / Perangkat':
@@ -1450,34 +1788,196 @@
                 }
             }
 
-            /**
-             * Escape HTML untuk mencegah XSS saat merender input pengguna ke tabel
-             */
-            function escapeHtml(str) {
-                const div = document.createElement('div');
-                div.textContent = str;
-                return div.innerHTML;
-            }
-
-            /**
-             * Menampilkan toast pemberitahuan singkat di sudut kanan bawah
-             */
             function showToast(message) {
                 toastNotice.textContent = message;
                 toastNotice.classList.add('show');
-                clearTimeout(toastTimer);
+                if (toastTimer) clearTimeout(toastTimer);
                 toastTimer = setTimeout(() => {
                     toastNotice.classList.remove('show');
                 }, 3000);
             }
 
+            function isNormalLeftClick(event) {
+                return (
+                    event.button === 0 &&
+                    !event.ctrlKey &&
+                    !event.metaKey &&
+                    !event.shiftKey &&
+                    !event.altKey
+                );
+            }
+
             /**
-             * Mengatur ulang kondisi formulir ke keadaan awal yang bersih
+             * Memperbarui URL browser secara aman tanpa memblokir perpindahan tampilan
+             * apabila dibuka lewat file:// atau pratinjau iframe sandboxed.
              */
+            function syncBrowserUrl(catSlug, viewMode) {
+                const params = new URLSearchParams();
+                if (catSlug) {
+                    params.set('cat', catSlug);
+                }
+                if (viewMode === 'form') {
+                    params.set('view', 'form');
+                }
+                const queryStr = params.toString();
+                const targetRelative = queryStr ? `?${queryStr}` : window.location.pathname.split('/').pop() || '?';
+
+                try {
+                    window.history.pushState({ cat: catSlug, view: viewMode }, '', queryStr ? `?${queryStr}` : window.location.pathname);
+                } catch (err) {
+                    try {
+                        window.location.hash = queryStr;
+                    } catch (hashErr) {
+                        // Abaikan jika lingkungan tidak mengizinkan perubahan URL
+                    }
+                }
+                return targetRelative;
+            }
+
+            /* ======================================================================
+               RENDER GERBANG PORTAL & DASHBOARD KLASIFIKASI
+               ====================================================================== */
+
+            function renderPortalLobby() {
+                const allItems = getStoredItems();
+                let globalBudget = 0;
+
+                const statsByCat = {
+                    unit: { count: 0, budget: 0 },
+                    sparepart: { count: 0, budget: 0 },
+                    service: { count: 0, budget: 0 },
+                    book: { count: 0, budget: 0 }
+                };
+
+                allItems.forEach((item) => {
+                    const nominal = Number(item.anggaran) || 0;
+                    globalBudget += nominal;
+
+                    if (item.klasifikasi === PORTAL_CATEGORIES.unit.name) {
+                        statsByCat.unit.count += 1;
+                        statsByCat.unit.budget += nominal;
+                    } else if (item.klasifikasi === PORTAL_CATEGORIES.sparepart.name) {
+                        statsByCat.sparepart.count += 1;
+                        statsByCat.sparepart.budget += nominal;
+                    } else if (item.klasifikasi === PORTAL_CATEGORIES.service.name) {
+                        statsByCat.service.count += 1;
+                        statsByCat.service.budget += nominal;
+                    } else if (item.klasifikasi === PORTAL_CATEGORIES.book.name) {
+                        statsByCat.book.count += 1;
+                        statsByCat.book.budget += nominal;
+                    }
+                });
+
+                globalTotalPaket.textContent = `${allItems.length} Paket`;
+                globalTotalAnggaran.textContent = formatRupiah(globalBudget);
+
+                Object.keys(statsByCat).forEach((slug) => {
+                    const countEl = document.getElementById(`portal-count-${slug}`);
+                    const budgetEl = document.getElementById(`portal-budget-${slug}`);
+                    if (countEl) countEl.textContent = `${statsByCat[slug].count} Paket Tercatat`;
+                    if (budgetEl) budgetEl.textContent = formatRupiah(statsByCat[slug].budget);
+                });
+            }
+
+            function renderDashboard(highlightLatest = false) {
+                const activeCat = getCategoryConfig(currentPortalSlug) || PORTAL_CATEGORIES.unit;
+                const allItems = getStoredItems();
+                const filteredItems = allItems.filter((item) => item.klasifikasi === activeCat.name);
+
+                const totalBudget = filteredItems.reduce((sum, item) => sum + (Number(item.anggaran) || 0), 0);
+                summaryTotalPaket.textContent = `${filteredItems.length} Paket`;
+                summaryTotalAnggaran.textContent = formatRupiah(totalBudget);
+
+                if (filteredItems.length === 0) {
+                    tabelRincianBody.innerHTML = `
+                        <tr>
+                            <td colspan="7">
+                                <div class="empty-state">
+                                    <div class="empty-state-icon" aria-hidden="true">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                            <line x1="9" y1="9" x2="15" y2="15"></line>
+                                            <line x1="15" y1="9" x2="9" y2="15"></line>
+                                        </svg>
+                                    </div>
+                                    <div class="empty-state-title">Belum Ada Rincian pada Portal ${escapeHtml(activeCat.name)}</div>
+                                    <p class="empty-state-desc">
+                                        Klik tombol <strong>"+ Input Rincian Item Baru"</strong> di pojok kanan bawah kartu ringkasan untuk menambahkan item baru ke portal ini.
+                                    </p>
+                                </div>
+                            </td>
+                        </tr>
+                    `;
+                    return;
+                }
+
+                const rowsHtml = filteredItems.map((item, idx) => {
+                    const isLatest = highlightLatest && idx === filteredItems.length - 1;
+                    return `
+                        <tr class="${isLatest ? 'row-highlight' : ''}">
+                            <td class="col-no">${idx + 1}</td>
+                            <td class="col-time">${escapeHtml(item.waktuInput || '-')}</td>
+                            <td><span class="${getCategoryBadgeClass(item.klasifikasi)}">${escapeHtml(item.klasifikasi)}</span></td>
+                            <td><span class="col-sku">${escapeHtml(item.idBarang)}</span></td>
+                            <td><strong>${escapeHtml(item.namaBarang)}</strong></td>
+                            <td class="col-amount">${formatRupiah(item.anggaran)}</td>
+                            <td class="col-date">${formatTanggalIndonesia(item.tanggal)}</td>
+                        </tr>
+                    `;
+                }).join('');
+
+                tabelRincianBody.innerHTML = rowsHtml;
+            }
+
+            /* ======================================================================
+               PENGATUR PERPINDAHAN TAMPILAN (PORTAL / DASHBOARD / FORMULIR)
+               ====================================================================== */
+
+            function showPortalView(updateHistory = true) {
+                currentPortalSlug = null;
+                currentViewMode = 'portal';
+
+                if (updateHistory) {
+                    syncBrowserUrl(null, 'portal');
+                }
+
+                renderPortalLobby();
+                viewDashboard.classList.add('hidden');
+                viewForm.classList.add('hidden');
+                headerActionsDashboard.classList.add('hidden');
+                viewPortal.classList.remove('hidden');
+                document.title = 'Sistem Manajemen Katalog & Anggaran Nusantara';
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+
+            function showDashboardView(slug, updateHistory = true, highlightLatest = false) {
+                const validCat = getCategoryConfig(slug) || PORTAL_CATEGORIES.unit;
+                currentPortalSlug = validCat.slug;
+                currentViewMode = 'dashboard';
+
+                if (updateHistory) {
+                    syncBrowserUrl(validCat.slug, 'dashboard');
+                }
+
+                activePortalTitle.textContent = validCat.name;
+                summaryCardHeading.textContent = `Ringkasan Anggaran — ${validCat.name}`;
+                tablePortalTitle.textContent = `Daftar Rincian Tersimpan — ${validCat.name}`;
+                btnTambahItem.setAttribute('href', `?cat=${validCat.slug}&view=form`);
+                linkGantiPortal.setAttribute('href', '?');
+
+                renderDashboard(highlightLatest);
+
+                viewPortal.classList.add('hidden');
+                viewForm.classList.add('hidden');
+                viewDashboard.classList.remove('hidden');
+                headerActionsDashboard.classList.remove('hidden');
+                document.title = `${validCat.name} — Sistem Manajemen Katalog & Anggaran Nusantara`;
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+
             function resetFormState() {
                 formInputItem.reset();
-                inputKategori.value = '';
-                [inputKategori, inputId, inputNama, inputAnggaran, inputTanggal].forEach((el) => {
+                [inputId, inputNama, inputAnggaran, inputTanggal].forEach((el) => {
                     el.classList.remove('is-invalid');
                 });
                 hideValidationError();
@@ -1485,99 +1985,98 @@
                 btnSave.disabled = false;
             }
 
-            /**
-             * Menampilkan tampilan Formulir Input (?view=form)
-             */
-            function showFormView() {
+            function showFormView(slug, updateHistory = true) {
+                const validCat = getCategoryConfig(slug) || PORTAL_CATEGORIES.unit;
+                currentPortalSlug = validCat.slug;
+                currentViewMode = 'form';
+
+                if (updateHistory) {
+                    syncBrowserUrl(validCat.slug, 'form');
+                }
+
                 resetFormState();
+
+                formPortalBadge.textContent = validCat.name;
+                formPortalBadge.className = getCategoryBadgeClass(validCat.name);
+                formPortalTitle.textContent = `Input Rincian Baru — ${validCat.name}`;
+                linkKembaliDashboard.setAttribute('href', `?cat=${validCat.slug}`);
+
+                viewPortal.classList.add('hidden');
                 viewDashboard.classList.add('hidden');
                 headerActionsDashboard.classList.add('hidden');
                 viewForm.classList.remove('hidden');
-                document.title = 'Input Rincian Baru — Sistem Manajemen Katalog & Anggaran Nusantara';
+                document.title = `Input ${validCat.name} — Sistem Manajemen Katalog & Anggaran Nusantara`;
                 window.scrollTo({ top: 0, behavior: 'smooth' });
             }
 
-            /**
-             * Menampilkan tampilan Dashboard Utama
-             */
-            function showDashboardView(highlightNewest = false) {
-                viewForm.classList.add('hidden');
-                viewDashboard.classList.remove('hidden');
-                headerActionsDashboard.classList.remove('hidden');
-                document.title = 'Sistem Manajemen Katalog & Anggaran Nusantara';
-                renderDashboard(highlightNewest);
-            }
-
-            /* ======================================================================
-               LOGIKA RENDER DASHBOARD UTAMA
-               ====================================================================== */
-
-            function renderDashboard(highlightNewest = false) {
-                const items = getStoredItems();
-
-                // Hitung total paket dan total anggaran
-                const totalPaket = items.length;
-                const totalAnggaran = items.reduce((acc, item) => acc + (Number(item.jumlahAnggaran) || 0), 0);
-
-                summaryTotalPaket.textContent = `${totalPaket} Paket`;
-                summaryTotalAnggaran.textContent = formatRupiah(totalAnggaran);
-
-                // Nonaktifkan tombol Hapus Semua Data jika data kosong
-                btnHapusSemua.disabled = totalPaket === 0;
-
-                // Render isi tabel
-                if (totalPaket === 0) {
-                    tabelRincianBody.innerHTML = `
-                        <tr>
-                            <td colspan="7">
-                                <div class="empty-state">
-                                    <div class="empty-state-icon">
-                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
-                                            <line x1="9" y1="9" x2="15" y2="9"></line>
-                                            <line x1="9" y1="13" x2="15" y2="13"></line>
-                                            <line x1="9" y1="17" x2="12" y2="17"></line>
-                                        </svg>
-                                    </div>
-                                    <div class="empty-state-title">Belum Ada Rincian Item Tersimpan</div>
-                                    <p class="empty-state-desc">
-                                        Klik tombol <strong>"+ Input Rincian Item Baru"</strong> pada kartu ringkasan di atas untuk mulai menambahkan data katalog &amp; anggaran.
-                                    </p>
-                                </div>
-                            </td>
-                        </tr>
-                    `;
-                    lastKnownCount = 0;
-                    return;
+            function routeFromLocation() {
+                let params = new URLSearchParams(window.location.search);
+                if (!params.has('cat') && !params.has('view') && window.location.hash.length > 1) {
+                    params = new URLSearchParams(window.location.hash.replace(/^#/, ''));
                 }
 
-                const rowsHtml = items.map((item, index) => {
-                    const isNewRow = highlightNewest && index >= lastKnownCount;
-                    const rowClass = isNewRow ? 'class="row-highlight"' : '';
-                    const badgeClass = getCategoryBadgeClass(item.klasifikasi);
+                const catParam = params.get('cat');
+                const viewParam = params.get('view');
+                const validCat = getCategoryConfig(catParam);
 
-                    return `
-                        <tr ${rowClass}>
-                            <td class="col-no">${index + 1}</td>
-                            <td class="col-time">${escapeHtml(item.waktuInput || '-')}</td>
-                            <td><span class="${badgeClass}">${escapeHtml(item.klasifikasi || '-')}</span></td>
-                            <td><span class="col-sku">${escapeHtml(item.idBarang || '-')}</span></td>
-                            <td><strong>${escapeHtml(item.namaBarang || '-')}</strong></td>
-                            <td class="col-amount">${formatRupiah(item.jumlahAnggaran)}</td>
-                            <td class="col-date">${formatTanggalPengadaan(item.tanggal)}</td>
-                        </tr>
-                    `;
-                }).join('');
-
-                tabelRincianBody.innerHTML = rowsHtml;
-                lastKnownCount = totalPaket;
+                if (validCat) {
+                    if (viewParam === 'form') {
+                        showFormView(validCat.slug, false);
+                    } else {
+                        showDashboardView(validCat.slug, false);
+                    }
+                } else {
+                    showPortalView(false);
+                }
             }
 
             /* ======================================================================
-               LOGIKA MODAL HAPUS SEMUA DATA
+               EVENT LISTENER NAVIGASI KLIK LANGSUNG & TAB BARU
+               ====================================================================== */
+
+            portalCards.forEach((card) => {
+                card.addEventListener('click', (e) => {
+                    if (isNormalLeftClick(e)) {
+                        e.preventDefault();
+                        const slug = card.getAttribute('data-portal-slug');
+                        showDashboardView(slug, true);
+                    }
+                });
+            });
+
+            linkGantiPortal.addEventListener('click', (e) => {
+                if (isNormalLeftClick(e)) {
+                    e.preventDefault();
+                    showPortalView(true);
+                }
+            });
+
+            btnTambahItem.addEventListener('click', (e) => {
+                if (isNormalLeftClick(e)) {
+                    e.preventDefault();
+                    showFormView(currentPortalSlug || 'unit', true);
+                }
+            });
+
+            linkKembaliDashboard.addEventListener('click', (e) => {
+                if (isNormalLeftClick(e)) {
+                    e.preventDefault();
+                    showDashboardView(currentPortalSlug || 'unit', true);
+                }
+            });
+
+            window.addEventListener('popstate', routeFromLocation);
+            window.addEventListener('hashchange', routeFromLocation);
+
+            /* ======================================================================
+               MODAL KONFIRMASI HAPUS DATA PER PORTAL
                ====================================================================== */
 
             function openModalHapus() {
+                const activeCat = getCategoryConfig(currentPortalSlug);
+                if (activeCat) {
+                    modalHapusDesc.innerHTML = `Apakah Anda yakin ingin menghapus <strong>seluruh rincian katalog dan anggaran</strong> pada portal <strong>${escapeHtml(activeCat.name)}</strong>? Tindakan ini tidak dapat dibatalkan.`;
+                }
                 modalKonfirmasiHapus.classList.add('open');
             }
 
@@ -1590,51 +2089,28 @@
             btnBatalHapus.addEventListener('click', closeModalHapus);
 
             modalKonfirmasiHapus.addEventListener('click', (e) => {
-                if (e.target === modalKonfirmasiHapus) closeModalHapus();
+                if (e.target === modalKonfirmasiHapus) {
+                    closeModalHapus();
+                }
             });
 
             btnKonfirmasiHapus.addEventListener('click', () => {
-                localStorage.removeItem(STORAGE_KEY);
+                const activeCat = getCategoryConfig(currentPortalSlug);
+                if (activeCat) {
+                    const remainingItems = getStoredItems().filter((item) => item.klasifikasi !== activeCat.name);
+                    saveStoredItems(remainingItems);
+                } else {
+                    saveStoredItems([]);
+                }
                 closeModalHapus();
                 renderDashboard(false);
-                showToast('Seluruh data katalog dan anggaran telah dihapus.');
+                showToast(`Seluruh data pada portal ${activeCat ? activeCat.name : ''} telah dihapus.`);
             });
 
             /* ======================================================================
-               LOGIKA HALAMAN FORMULIR (?view=form) & MODAL KLASIFIKASI
+               LOGIKA HALAMAN FORMULIR (?cat=...&view=form)
                ====================================================================== */
 
-            function openModalKategori() {
-                modalKategori.classList.add('open');
-            }
-
-            function closeModalKategori() {
-                modalKategori.classList.remove('open');
-            }
-
-            // Buka modal saat tombol Choose atau kotak input readonly diklik
-            btnChoose.addEventListener('click', openModalKategori);
-            inputKategori.addEventListener('click', openModalKategori);
-
-            btnCloseModalKategori.addEventListener('click', closeModalKategori);
-            btnCancelModalKategori.addEventListener('click', closeModalKategori);
-
-            modalKategori.addEventListener('click', (e) => {
-                if (e.target === modalKategori) closeModalKategori();
-            });
-
-            // Pilih salah satu dari 4 klasifikasi komponen -> isi input & tutup modal otomatis
-            categoryOptionBtns.forEach((btn) => {
-                btn.addEventListener('click', () => {
-                    const selectedValue = btn.getAttribute('data-value');
-                    inputKategori.value = selectedValue;
-                    inputKategori.classList.remove('is-invalid');
-                    hideValidationError();
-                    closeModalKategori();
-                });
-            });
-
-            // Pratinjau format Rupiah saat pengguna mengetik nominal anggaran
             inputAnggaran.addEventListener('input', () => {
                 const val = parseFloat(inputAnggaran.value);
                 if (!isNaN(val) && val > 0) {
@@ -1644,7 +2120,6 @@
                 }
             });
 
-            // Hapus tanda merah validasi saat pengguna memperbaiki input
             [inputId, inputNama, inputAnggaran, inputTanggal].forEach((field) => {
                 field.addEventListener('input', () => {
                     field.classList.remove('is-invalid');
@@ -1661,30 +2136,24 @@
                 formValidationAlert.classList.remove('show');
             }
 
-            // Submit Form: Validasi, Simpan ke localStorage, Notifikasi Hijau, Tutup/Redirect setelah 1 detik
             formInputItem.addEventListener('submit', (e) => {
                 e.preventDefault();
 
-                const kategori = inputKategori.value.trim();
+                const activeCat = getCategoryConfig(currentPortalSlug) || PORTAL_CATEGORIES.unit;
+                const kategori = activeCat.name;
                 const idBarang = inputId.value.trim();
                 const namaBarang = inputNama.value.trim();
                 const anggaranRaw = inputAnggaran.value.trim();
                 const anggaranNum = parseFloat(anggaranRaw);
                 const tanggal = inputTanggal.value.trim();
 
-                // Reset status error
-                [inputKategori, inputId, inputNama, inputAnggaran, inputTanggal].forEach((el) => {
+                [inputId, inputNama, inputAnggaran, inputTanggal].forEach((el) => {
                     el.classList.remove('is-invalid');
                 });
                 hideValidationError();
 
-                // Validasi kelengkapan semua kolom
                 let firstInvalid = null;
 
-                if (!kategori) {
-                    inputKategori.classList.add('is-invalid');
-                    firstInvalid = firstInvalid || btnChoose;
-                }
                 if (!idBarang) {
                     inputId.classList.add('is-invalid');
                     firstInvalid = firstInvalid || inputId;
@@ -1708,148 +2177,71 @@
                     return;
                 }
 
-                // Susun objek data baru
-                const now = new Date();
+                btnSave.disabled = true;
+
+                const existingItems = getStoredItems();
                 const newItem = {
-                    waktuInput: formatWaktuInput(now),
+                    id: 'ITEM-' + Date.now() + '-' + Math.floor(Math.random() * 1000),
+                    waktuInput: formatWaktuInput(new Date()),
                     klasifikasi: kategori,
+                    portalSlug: activeCat.slug,
                     idBarang: idBarang,
                     namaBarang: namaBarang,
-                    jumlahAnggaran: anggaranNum,
+                    anggaran: anggaranNum,
                     tanggal: tanggal
                 };
 
-                // Simpan ke localStorage
-                const existingItems = getStoredItems();
                 existingItems.push(newItem);
-                const saved = saveStoredItems(existingItems);
+                saveStoredItems(existingItems);
 
-                if (!saved) {
-                    showValidationError('Terjadi kesalahan saat menyimpan ke penyimpanan lokal browser.');
-                    return;
-                }
-
-                // Nonaktifkan tombol Save agar tidak terjadi klik ganda
-                btnSave.disabled = true;
-
-                // Tampilkan pesan notifikasi hijau: "Data Berhasil Disimpan!"
+                // Tampilkan notifikasi hijau "Data Berhasil Disimpan!"
                 saveNotificationOverlay.classList.add('show');
 
-                // Setelah 1 detik: tutup tab otomatis menggunakan window.close()
-                // atau kembali ke dashboard utama jika dibuka melalui klik langsung di tab yang sama
+                // Setelah 1 detik, tutup tab secara otomatis atau kembali ke dashboard portal aktif
                 setTimeout(() => {
+                    saveNotificationOverlay.classList.remove('show');
                     try {
                         window.close();
                     } catch (err) {
                         // Abaikan jika browser memblokir window.close()
                     }
-                    // Fallback kembali ke tampilan dashboard utama bila tab tidak tertutup
-                    setTimeout(() => {
-                        saveNotificationOverlay.classList.remove('show');
-                        resetFormState();
-                        try {
-                            window.history.pushState({ view: 'dashboard' }, '', getMainPageUrl());
-                        } catch (err) {
-                            // Abaikan jika pushState dibatasi pada protokol lokal/iframe
-                        }
-                        showDashboardView(true);
-                    }, 80);
+                    showDashboardView(activeCat.slug, true, true);
                 }, 1000);
-            });
-
-            // Penanganan klik langsung (klik kiri biasa) pada tombol "+ Input Rincian Item Baru"
-            // Tetap membiarkan klik kanan / Ctrl+Klik / klik tengah membuka tab baru secara alami
-            if (btnTambahItem) {
-                btnTambahItem.addEventListener('click', (e) => {
-                    if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button !== 0) {
-                        return;
-                    }
-                    e.preventDefault();
-                    try {
-                        window.history.pushState({ view: 'form' }, '', '?view=form');
-                    } catch (err) {
-                        // Abaikan jika pushState dibatasi pada protokol file:// atau preview iframe
-                    }
-                    showFormView();
-                });
-            }
-
-            // Penanganan klik langsung pada tautan kembali ke Dashboard Utama
-            if (linkKembaliDashboard) {
-                linkKembaliDashboard.addEventListener('click', (e) => {
-                    if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button !== 0) {
-                        return;
-                    }
-                    e.preventDefault();
-                    try {
-                        window.history.pushState({ view: 'dashboard' }, '', getMainPageUrl());
-                    } catch (err) {
-                        // Abaikan jika pushState dibatasi
-                    }
-                    showDashboardView(false);
-                });
-            }
-
-            // Mendukung tombol Back/Forward browser saat navigasi antar tampilan
-            window.addEventListener('popstate', initApp);
-
-            // Tutup modal dengan tombol Escape
-            document.addEventListener('keydown', (e) => {
-                if (e.key === 'Escape') {
-                    if (modalKategori.classList.contains('open')) closeModalKategori();
-                    if (modalKonfirmasiHapus.classList.contains('open')) closeModalHapus();
-                }
             });
 
             /* ======================================================================
                SINKRONISASI REAL-TIME ANTAR-TAB BROWSER
                ====================================================================== */
 
-            window.addEventListener('storage', (event) => {
-                if (event.key === STORAGE_KEY || event.key === null) {
-                    const params = new URLSearchParams(window.location.search);
-                    if (params.get('view') !== 'form') {
+            window.addEventListener('storage', (e) => {
+                if (e.key === STORAGE_KEY) {
+                    if (currentViewMode === 'portal') {
+                        renderPortalLobby();
+                    } else if (currentViewMode === 'dashboard') {
                         renderDashboard(true);
-                        showToast('Data baru diterima & disinkronkan secara otomatis!');
+                        showToast('Daftar rincian diperbarui otomatis dari tab lain.');
                     }
                 }
             });
 
-            // Sinkronisasi tambahan saat tab kembali aktif/fokus
-            window.addEventListener('focus', () => {
-                const params = new URLSearchParams(window.location.search);
-                if (params.get('view') !== 'form') {
-                    const currentItems = getStoredItems();
-                    if (currentItems.length !== lastKnownCount) {
-                        renderDashboard(currentItems.length > lastKnownCount);
+            document.addEventListener('visibilitychange', () => {
+                if (!document.hidden) {
+                    if (currentViewMode === 'portal') {
+                        renderPortalLobby();
+                    } else if (currentViewMode === 'dashboard') {
+                        renderDashboard(false);
                     }
                 }
             });
 
-            /* ======================================================================
-               INISIALISASI ROUTING BERDASARKAN PARAMETER URL (?view=form)
-               ====================================================================== */
-
-            function initApp() {
-                const params = new URLSearchParams(window.location.search);
-                const currentView = params.get('view');
-
-                // Sesuaikan tautan kembali agar mengarah ke file HTML saat ini tanpa query
-                if (linkKembaliDashboard) {
-                    linkKembaliDashboard.setAttribute('href', getMainPageUrl());
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && modalKonfirmasiHapus.classList.contains('open')) {
+                    closeModalHapus();
                 }
+            });
 
-                if (currentView === 'form') {
-                    // Tampilkan Halaman Formulir Input
-                    showFormView();
-                } else {
-                    // Tampilkan Halaman Utama (Dashboard Daftar Item)
-                    showDashboardView(false);
-                }
-            }
-
-            // Jalankan inisialisasi saat DOM siap
-            initApp();
+            // Inisialisasi tampilan awal saat halaman dimuat
+            routeFromLocation();
         })();
     </script>
 </body>
